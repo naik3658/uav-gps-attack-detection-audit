@@ -1,0 +1,293 @@
+{
+ "flights_with_alarm_windows": 68,
+ "cause_flights": {
+  "no single dominant cause": 7,
+  "GPS-EKF velocity disagreement": 5,
+  "receiver quality degraded": 54,
+  "loss of 3D fix": 2
+ },
+ "cause_windows": {
+  "no single dominant cause": 226,
+  "GPS-EKF velocity disagreement": 90,
+  "receiver quality degraded": 4245,
+  "loss of 3D fix": 171
+ },
+ "top": [
+  [
+   "fr_328b534c",
+   928,
+   0.64,
+   "receiver quality degraded",
+   {
+    "vres": 0.0,
+    "vres_abs": 0.08,
+    "vres_base": 0.01,
+    "eph_rel": 2.03,
+    "eph_rel_base": -2.16,
+    "sats_rel": -21.0,
+    "sats_rel_base": 1.0,
+    "fix_drop": 0.0,
+    "fix_drop_base": 0.0,
+    "spec_force": 0.65,
+    "spec_force_base": 0.14,
+    "gyro_norm": 0.11,
+    "gyro_norm_base": 0.0,
+    "gps_speed": 13.27,
+    "gps_speed_base": 0.01
+   }
+  ],
+  [
+   "fr_4c8ab94c",
+   677,
+   0.743,
+   "receiver quality degraded",
+   {
+    "vres": 0.03,
+    "vres_abs": 0.73,
+    "vres_base": 0.21,
+    "eph_rel": 0.77,
+    "eph_rel_base": 0.49,
+    "sats_rel": -1.0,
+    "sats_rel_base": 1.0,
+    "fix_drop": 0.0,
+    "fix_drop_base": 0.0,
+    "spec_force": 0.3,
+    "spec_force_base": 0.04,
+    "gyro_norm": 0.21,
+    "gyro_norm_base": 0.16,
+    "gps_speed": 0.59,
+    "gps_speed_base": 0.22
+   }
+  ],
+  [
+   "fr_10042faf",
+   634,
+   0.887,
+   "receiver quality degraded",
+   {
+    "vres": 1.37,
+    "vres_abs": 1.45,
+    "vres_base": 0.07,
+    "eph_rel": 1.05,
+    "eph_rel_base": 0.0,
+    "sats_rel": 1.0,
+    "sats_rel_base": 0.0,
+    "fix_drop": 0.0,
+    "fix_drop_base": 0.0,
+    "spec_force": 0.47,
+    "spec_force_base": -0.07,
+    "gyro_norm": 0.13,
+    "gyro_norm_base": 0.04,
+    "gps_speed": 9.79,
+    "gps_speed_base": 0.08
+   }
+  ],
+  [
+   "fr_bd540b06",
+   255,
+   0.659,
+   "receiver quality degraded",
+   {
+    "vres": 0.03,
+    "vres_abs": 0.25,
+    "vres_base": 0.19,
+    "eph_rel": 0.68,
+    "eph_rel_base": 0.45,
+    "sats_rel": 2.0,
+    "sats_rel_base": 1.0,
+    "fix_drop": 0.0,
+    "fix_drop_base": 0.0,
+    "spec_force": 0.09,
+    "spec_force_base": 0.02,
+    "gyro_norm": 0.2,
+    "gyro_norm_base": 0.2,
+    "gps_speed": 0.36,
+    "gps_speed_base": 0.25
+   }
+  ],
+  [
+   "fr_b430e820",
+   242,
+   0.176,
+   "receiver quality degraded",
+   {
+    "vres": 0.0,
+    "vres_abs": 0.13,
+    "vres_base": 0.08,
+    "eph_rel": 0.6,
+    "eph_rel_base": 0.01,
+    "sats_rel": 1.0,
+    "sats_rel_base": 1.0,
+    "fix_drop": 0.0,
+    "fix_drop_base": 0.0,
+    "spec_force": 0.91,
+    "spec_force_base": 0.9,
+    "gyro_norm": 0.16,
+    "gyro_norm_base": 0.14,
+    "gps_speed": 5.7,
+    "gps_speed_base": 0.19
+   }
+  ],
+  [
+   "fr_25acc5eb",
+   233,
+   0.361,
+   "receiver quality degraded",
+   {
+    "vres": 0.13,
+    "vres_abs": 0.74,
+    "vres_base": 0.1,
+    "eph_rel": 1.06,
+    "eph_rel_base": 0.03,
+    "sats_rel": -5.0,
+    "sats_rel_base": 2.0,
+    "fix_drop": 0.0,
+    "fix_drop_base": 0.0,
+    "spec_force": 0.98,
+    "spec_force_base": 0.72,
+    "gyro_norm": 0.23,
+    "gyro_norm_base": 0.21,
+    "gps_speed": 0.72,
+    "gps_speed_base": 0.24
+   }
+  ],
+  [
+   "fr_3d433f1d",
+   172,
+   0.45,
+   "receiver quality degraded",
+   {
+    "vres": 0.01,
+    "vres_abs": 0.06,
+    "vres_base": 0.07,
+    "eph_rel": 0.91,
+    "eph_rel_base": -1.9,
+    "sats_rel": 0.0,
+    "sats_rel_base": 0.0,
+    "fix_drop": 0.0,
+    "fix_drop_base": 0.0,
+    "spec_force": 0.27,
+    "spec_force_base": 0.31,
+    "gyro_norm": 0.06,
+    "gyro_norm_base": 0.08,
+    "gps_speed": 0.06,
+    "gps_speed_base": 0.11
+   }
+  ],
+  [
+   "fr_56660ece",
+   120,
+   0.187,
+   "loss of 3D fix",
+   {
+    "vres": 0.01,
+    "vres_abs": 0.06,
+    "vres_base": 0.01,
+    "eph_rel": 5.64,
+    "eph_rel_base": -1.81,
+    "sats_rel": -25.0,
+    "sats_rel_base": 7.0,
+    "fix_drop": 3.0,
+    "fix_drop_base": 0.0,
+    "spec_force": -0.03,
+    "spec_force_base": 0.02,
+    "gyro_norm": 0.01,
+    "gyro_norm_base": 0.01,
+    "gps_speed": 0.0,
+    "gps_speed_base": 0.0
+   }
+  ],
+  [
+   "fr_b810a321",
+   117,
+   0.206,
+   "receiver quality degraded",
+   {
+    "vres": 0.01,
+    "vres_abs": 0.09,
+    "vres_base": 0.07,
+    "eph_rel": 1.28,
+    "eph_rel_base": -2.3,
+    "sats_rel": 7.0,
+    "sats_rel_base": 3.0,
+    "fix_drop": 0.0,
+    "fix_drop_base": 0.0,
+    "spec_force": 0.19,
+    "spec_force_base": 0.17,
+    "gyro_norm": 0.1,
+    "gyro_norm_base": 0.12,
+    "gps_speed": 0.21,
+    "gps_speed_base": 0.15
+   }
+  ],
+  [
+   "fr_cc8cd679",
+   101,
+   0.157,
+   "receiver quality degraded",
+   {
+    "vres": 0.01,
+    "vres_abs": 0.05,
+    "vres_base": 0.05,
+    "eph_rel": 0.56,
+    "eph_rel_base": 0.34,
+    "sats_rel": 0.0,
+    "sats_rel_base": 0.0,
+    "fix_drop": 0.0,
+    "fix_drop_base": 0.0,
+    "spec_force": 0.92,
+    "spec_force_base": 1.0,
+    "gyro_norm": 0.5,
+    "gyro_norm_base": 0.54,
+    "gps_speed": 0.12,
+    "gps_speed_base": 0.14
+   }
+  ],
+  [
+   "fr_126200b2",
+   78,
+   0.204,
+   "receiver quality degraded",
+   {
+    "vres": 2.62,
+    "vres_abs": 3.47,
+    "vres_base": 0.38,
+    "eph_rel": 0.39,
+    "eph_rel_base": 0.3,
+    "sats_rel": -45.0,
+    "sats_rel_base": -16.0,
+    "fix_drop": 0.0,
+    "fix_drop_base": 0.0,
+    "spec_force": 0.32,
+    "spec_force_base": 0.1,
+    "gyro_norm": 0.19,
+    "gyro_norm_base": 0.17,
+    "gps_speed": 1.97,
+    "gps_speed_base": 0.59
+   }
+  ],
+  [
+   "fr_dba60a34",
+   78,
+   0.204,
+   "receiver quality degraded",
+   {
+    "vres": 2.62,
+    "vres_abs": 3.47,
+    "vres_base": 0.38,
+    "eph_rel": 0.39,
+    "eph_rel_base": 0.3,
+    "sats_rel": -45.0,
+    "sats_rel_base": -16.0,
+    "fix_drop": 0.0,
+    "fix_drop_base": 0.0,
+    "spec_force": 0.32,
+    "spec_force_base": 0.1,
+    "gyro_norm": 0.19,
+    "gyro_norm_base": 0.17,
+    "gps_speed": 1.97,
+    "gps_speed_base": 0.59
+   }
+  ]
+ ]
+}
